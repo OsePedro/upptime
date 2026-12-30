@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/mwaro.com.ico",
     "slug": "mwaro",
     "status": "up",
-    "uptime": "99.46%",
+    "uptime": "99.47%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 460,
-    "timeDay": 406,
-    "timeWeek": 406,
-    "timeMonth": 457,
-    "timeYear": 461,
+    "timeDay": 388,
+    "timeWeek": 412,
+    "timeMonth": 450,
+    "timeYear": 460,
     "dailyMinutesDown": {}
   },
   {
@@ -29,10 +29,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 463,
-    "timeDay": 382,
-    "timeWeek": 461,
-    "timeMonth": 469,
-    "timeYear": 463,
+    "timeDay": 365,
+    "timeWeek": 460,
+    "timeMonth": 463,
+    "timeYear": 462,
     "dailyMinutesDown": {}
   },
   {
@@ -47,10 +47,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 459,
-    "timeDay": 373,
-    "timeWeek": 406,
-    "timeMonth": 464,
-    "timeYear": 461,
+    "timeDay": 371,
+    "timeWeek": 405,
+    "timeMonth": 457,
+    "timeYear": 460,
     "dailyMinutesDown": {}
   },
   {
@@ -65,10 +65,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 576,
-    "timeDay": 545,
-    "timeWeek": 542,
-    "timeMonth": 576,
-    "timeYear": 582,
+    "timeDay": 496,
+    "timeWeek": 538,
+    "timeMonth": 569,
+    "timeYear": 581,
     "dailyMinutesDown": {}
   }
 ]
